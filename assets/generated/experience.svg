@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="434" viewBox="0 0 1000 434" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#121a35"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+<linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6fae"/><stop offset=".5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#5b8cff"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;} .mono{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;}
+.e{opacity:0;animation:up .6s ease forwards}
+@keyframes up{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.draw{stroke-dasharray:400;stroke-dashoffset:400;animation:dr 1.6s ease forwards .2s}
+@keyframes dr{to{stroke-dashoffset:0}}
+</style>
+<rect x="0.5" y="0.5" width="999" height="433" rx="18" fill="url(#bg)" stroke="#202b4d"/>
+<rect x="0.5" y="0.5" width="999" height="433" rx="18" fill="url(#grid)"/>
+<text x="32" y="44" class="mono" font-size="12" letter-spacing="2" fill="#ff8a3d">WHERE I'VE WORKED</text>
+<text x="32" y="76" font-size="26" font-weight="800" fill="#eef1fb">Experience &amp; Research</text>
+<line x1="200" y1="112" x2="200" y2="374" stroke="#202b4d" stroke-width="2"/>
+<line x1="200" y1="112" x2="200" y2="374" stroke="url(#tl)" stroke-width="2" class="draw"/>
+<g class="e" style="animation-delay:0.25s"><text x="176" y="124" text-anchor="end" class="mono" font-size="12" fill="#8b96b8">2027</text><circle cx="200" cy="120" r="9" fill="#0a0f1f" stroke="#ff6fae" stroke-width="2.5"/><circle cx="200" cy="120" r="3.5" fill="#ff6fae"/><text x="226" y="120" font-size="16.5" font-weight="700" fill="#eef1fb">Research Author<tspan fill="#ff6fae" font-weight="600">  ·  ITherm 2027 (abstract ITherm27-323)</tspan></text><text x="226" y="142" font-size="13.5" fill="#8b96b8">Workload-aware predictive control of liquid cooling</text></g>
+<g class="e" style="animation-delay:0.47s"><text x="176" y="186" text-anchor="end" class="mono" font-size="12" fill="#8b96b8">Jun - Jul 2026</text><circle cx="200" cy="182" r="9" fill="#0a0f1f" stroke="#ff8a3d" stroke-width="2.5"/><circle cx="200" cy="182" r="3.5" fill="#ff8a3d"/><text x="226" y="182" font-size="16.5" font-weight="700" fill="#eef1fb">Web Development Intern<tspan fill="#ff8a3d" font-weight="600">  ·  Yinolite Solution</tspan></text><text x="226" y="204" font-size="13.5" fill="#8b96b8">Built and maintained web pages</text></g>
+<g class="e" style="animation-delay:0.69s"><text x="176" y="248" text-anchor="end" class="mono" font-size="12" fill="#8b96b8">Jun - Jul 2026</text><circle cx="200" cy="244" r="9" fill="#0a0f1f" stroke="#ffc24b" stroke-width="2.5"/><circle cx="200" cy="244" r="3.5" fill="#ffc24b"/><text x="226" y="244" font-size="16.5" font-weight="700" fill="#eef1fb">Full Stack Development Intern<tspan fill="#ffc24b" font-weight="600">  ·  CodeAlpha (virtual)</tspan></text><text x="226" y="266" font-size="13.5" fill="#8b96b8">Full stack development program</text></g>
+<g class="e" style="animation-delay:0.91s"><text x="176" y="310" text-anchor="end" class="mono" font-size="12" fill="#8b96b8">Feb - May 2026</text><circle cx="200" cy="306" r="9" fill="#0a0f1f" stroke="#3ddc97" stroke-width="2.5"/><circle cx="200" cy="306" r="3.5" fill="#3ddc97"/><text x="226" y="306" font-size="16.5" font-weight="700" fill="#eef1fb">Data Science Intern<tspan fill="#3ddc97" font-weight="600">  ·  iStudio</tspan></text><text x="226" y="328" font-size="13.5" fill="#8b96b8">COVID-19 data analysis and visualization</text></g>
+<g class="e" style="animation-delay:1.13s"><text x="176" y="372" text-anchor="end" class="mono" font-size="12" fill="#8b96b8">Mar - Apr 2025</text><circle cx="200" cy="368" r="9" fill="#0a0f1f" stroke="#5b8cff" stroke-width="2.5"/><circle cx="200" cy="368" r="3.5" fill="#5b8cff"/><text x="226" y="368" font-size="16.5" font-weight="700" fill="#eef1fb">Data Science Intern<tspan fill="#5b8cff" font-weight="600">  ·  1Stop.ai (IIT program)</tspan></text><text x="226" y="390" font-size="13.5" fill="#8b96b8">Hate speech detection with ML and NLP</text></g>
+</svg>
