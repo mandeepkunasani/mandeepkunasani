@@ -104,4 +104,4 @@
   <img src="assets/generated/footer.svg" width="100%" alt="Thanks for stopping by" />
 </p>
 
-<p align="center"><sub>Cards are drawn by <code>scripts/build_profile.py</code> and refreshed every day by GitHub Actions.</sub></p>
+<p align="center"><sub><b>Developed by Mandeep Kunasani</b> · Support: <a href="mailto:mandeepkunasani@gmail.com">mandeepkunasani@gmail.com</a> · 9573462444<br />Cards are drawn by <code>scripts/build_profile.py</code> and refreshed every day by GitHub Actions.</sub></p>
