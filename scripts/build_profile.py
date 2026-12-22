@@ -124,7 +124,7 @@ def banner(stats):
     # typing line (SMIL, loops)
     period = 3.6
     total = period * len(ROLES)
-    cw, ty = 10.8, 166
+    cw, ty = 12.2, 166
     parts = []
     for i, role in enumerate(ROLES):
         width = len(role) * cw + 2
