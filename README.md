@@ -97,9 +97,6 @@
   <img src="assets/generated/languages.svg" width="49%" alt="Most used languages" />
 </p>
 <p align="center">
-  <img src="assets/generated/streak.svg" width="100%" alt="Contribution streak" />
-</p>
-<p align="center">
   <img src="assets/generated/skyline.svg" width="100%" alt="3D contribution skyline for the last year" />
 </p>
 

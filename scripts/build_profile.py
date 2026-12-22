@@ -458,15 +458,15 @@ def fmt(d):
 
 def stats3d(s):
     w, h = 490, 320
-    items = [("Commits", s["commits"], AMBER), ("Contribs", s["total"], ORANGE), ("Repos", s["repos"], GREEN),
-             ("PRs", s["prs"], PINK), ("Issues", s["issues"], PURPLE), ("Stars", s["stars"], BLUE)]
+    items = [("Repos", s["repos"], GREEN), ("Contribs", s["total"], ORANGE), ("Languages", len(s["langs"]), AMBER),
+             ("Live apps", 14, PINK), ("Stars", s["stars"], BLUE)]
     mx = max(1, max(v for _, v, _ in items))
     parts = [f'<text x="26" y="40" class="mono" font-size="11" letter-spacing="2" fill="{ORANGE}">GITHUB STATS</text>',
              f'<text x="26" y="66" font-size="20" font-weight="800" fill="{TEXT}">Mandeep\'s GitHub Stats</text>',
              f'<path d="M40 268 L440 268 L470 252 L70 252 Z" fill="#ffffff" fill-opacity=".04" stroke="{LINE}"/>']
     base, bw, dx, dy = 262, 40, 16, 9
     for i, (lab, v, c) in enumerate(items):
-        x = 58 + i * 66
+        x = 62 + i * 78
         hgt = 8 + 150 * math.sqrt(v / mx)
         top = base - hgt
         g = (f'<polygon points="{x+bw},{base} {x+bw+dx},{base-dy} {x+bw+dx},{top-dy} {x+bw},{top}" fill="{c}" fill-opacity=".55"/>'
@@ -477,7 +477,7 @@ def stats3d(s):
         parts.append(f'<g class="bar" style="animation-delay:{0.12*i:.2f}s">{g}</g>')
         parts.append(f'<text x="{x+bw/2+dx/2}" y="{top-dy-8:.1f}" text-anchor="middle" font-size="14" font-weight="800" fill="{TEXT}" class="fade" style="animation-delay:{0.6+0.12*i:.2f}s">{v}</text>')
         parts.append(f'<text x="{x+bw/2}" y="290" text-anchor="middle" class="mono" font-size="11" fill="{MUTED}">{lab}</text>')
-    parts.append(f'<text x="{w-22}" y="40" text-anchor="end" class="mono" font-size="10" fill="{MUTED}">last 12 months · {esc(s["updated"])}</text>')
+    parts.append(f'<text x="{w-22}" y="40" text-anchor="end" class="mono" font-size="10" fill="{MUTED}">updated {esc(s["updated"])}</text>')
     defs = '<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient>'
     style = """.bar{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:grow 1s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes grow{to{transform:scaleY(1)}}
